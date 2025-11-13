@@ -1,0 +1,127 @@
+
+body {
+   background-color: #fff2e6;
+  font-family: 'Poppins', sans-serif;
+  color: #3b2f2f;
+  margin: 0;
+  padding: 0;
+}
+
+/* ====== Encabezado ====== */
+.navbar {
+  background-color: #b71c1c !important; /* rojo vino */
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+.navbar-brand, 
+.nav-link, 
+.navbar-text {
+  color: #f8f5f0 !important;
+  font-weight: 500;
+}
+
+.nav-link:hover {
+  color: #ffd54f !important; /* dorado */
+}
+
+/* ====== Títulos ====== */
+h1, h2, h3 {
+  color: #a62300;
+  text-shadow: 1px 1px 1px #ffebc4;
+  font-weight: bold;
+}
+
+/* ====== Botones ====== */
+.btn-primary {
+  background-color: #c62828;
+  border: none;
+  transition: 0.3s;
+}
+
+.btn-primary:hover {
+  background-color: red;
+}
+
+.btn-secondary {
+  background-color: #ffcc80;
+  color: #5a3d00;
+  border: none;
+}
+
+.btn-secondary:hover {
+  background-color: #ffb74d;
+  color: #3e2723;
+}
+
+.btn-danger {
+  background-color: #8e0000;
+  border: none;
+}
+
+.btn-danger:hover {
+  background-color: #5a0000;
+}
+
+/* ====== Formularios ====== */
+.form-control {
+  border-radius: 10px;
+  border: 1px solid #c62828;
+  background-color: #fffaf5;
+}
+
+.form-control:focus {
+  border-color: #ffb74d;
+  box-shadow: 0 0 5px #ffb74d;
+}
+
+/* ====== Tablas ====== */
+.table {
+  background-color: #fff;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.table thead {
+  background-color: #c62828;
+  color: #fff;
+}
+
+.table tbody tr:hover {
+  background-color: #ffe0b2;
+}
+
+/* ====== Modal ====== */
+.modal-content {
+  border-radius: 15px;
+  background-color: #fff8f0;
+}
+
+.modal-header {
+  background-color: #c62828;
+  color: white;
+  border-top-left-radius: 15px;
+  border-top-right-radius: 15px;
+}
+
+/* ====== Footer ====== */
+footer {
+  width: 100%;
+  text-align: center;
+  background-color: wheat; /* fondo oscuro */
+  color: black;
+  padding: 20px 0;
+  position: relative;
+  left: 0;
+}
+
+/* ====== Imágenes ====== */
+img {
+  width: 1200px;
+  font-weight: 200;
+  margin-left: auto;
+  margin-right: auto; 
+  background-color: rgba(0, 0, 0, 0.5);
+  padding: 10px 20px;
+  border-radius: 10px
+      
+}
